@@ -1,3 +1,6 @@
+# 👋 &nbsp;Hi there, I'm HOANG KHANH TUNG
+
+
 ### Languages
 
 ![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
@@ -18,4 +21,4 @@
 
 ### My Main Projects
 
-[![](https://img.shields.io/badge/-📝%20Summarizer-000)](https://github.com/HoangKhanhTung0111/MLOPS-Project-US-Visa)
+[![](https://img.shields.io/badge/-📝%20MLOPS-000)](https://github.com/HoangKhanhTung0111/MLOPS-Project-US-Visa)

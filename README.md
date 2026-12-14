@@ -21,5 +21,5 @@
 
 ### My Main Projects
 
-[![](https://img.shields.io/badge/-📝%20MLOPS-000)](https://github.com/HoangKhanhTung0111/MLOPS-Project-US-Visa)
-[![](https://img.shields.io/badge/-📝%20Jetson-VLA-000)](https://github.com/HoangKhanhTung0111/vla-jetson)
+[![MLOPS](https://shields.io)](https://github.com/HoangKhanhTung0111/MLOPS-Project-US-Visa)
+[![Jetson-VLA](https://shields.io)](https://github.com/HoangKhanhTung0111/vla-jetson)

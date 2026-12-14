@@ -20,6 +20,6 @@
 ![TensorFlow](https://img.shields.io/badge/-TensorFlow-000?&logo=TensorFlow)
 
 ### My Main Projects
-
 [![MLOPS](https://shields.io)](https://github.com/HoangKhanhTung0111/MLOPS-Project-US-Visa)
 [![Jetson-VLA](https://shields.io)](https://github.com/HoangKhanhTung0111/vla-jetson)
+
